@@ -1071,6 +1071,7 @@
 {"name": "geochron.org", "categories": ["ecommerce_shopping"], "verified": false}
 {"name": "geocosmic.org", "categories": ["religious"], "verified": false}
 {"name": "geofound.org", "categories": ["religious"], "verified": false}
+{"name": "geogebra.org", "categories": ["education_science_research", "software_technology_hardware"], "verified": true}
 {"name": "geographicalsociety.org", "categories": ["travel"], "verified": false}
 {"name": "geom.org", "categories": ["religious"], "verified": false}
 {"name": "geomancy.org", "categories": ["religious"], "verified": false}
