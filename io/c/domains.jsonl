@@ -41,6 +41,7 @@
 {"name": "coda.io", "categories": ["business_services_industry", "software_technology_hardware"], "verified": true}
 {"name": "codefund.io", "categories": ["advertising"], "verified": false}
 {"name": "codepen.io", "categories": ["software_technology_hardware"], "verified": false}
+{"name": "codesandbox.io", "categories": ["education_science_research", "software_technology_hardware"], "verified": true}
 {"name": "coinads.io", "categories": ["advertising"], "verified": false}
 {"name": "coinrail.io", "categories": ["user_tracking"], "verified": false}
 {"name": "cointraffic.io", "categories": ["advertising"], "verified": false}
